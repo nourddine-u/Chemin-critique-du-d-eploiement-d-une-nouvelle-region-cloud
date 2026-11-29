@@ -1,0 +1,9 @@
+cas;duree;chemin_critique_change;taches_critiques_en_plus;taches_critiques_en_moins
+A (tache critique N28->N30, +5 j);207;non;;
+B (non critique N27->N30, +6 j);202;non;;
+C (non critique N27->N30, +15 j);207;oui;N27->N30;N27->N28 N28->N30
+D1 (N28->N29 +7 j et N29->N30 +4 j);202;non;;
+D2 (N28->N29 +12 j et N29->N30 +8 j);210;oui;N28->N29 N29->N30;N28->N30
+reduction A (tache critique N28->N30, +5 j);197;depense 15000;N11->N13:-3 N14->N16:-2 N16->N18:-2 N22->N24:-1 N28->N30:-2;
+reduction C (non critique N27->N30, +15 j);197;depense 15000;N11->N13:-3 N14->N16:-2 N16->N18:-2 N22->N24:-1 N27->N30:-2;
+retour a la reference cas A;202;depense 7500;;
