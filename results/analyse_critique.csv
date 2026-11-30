@@ -1,0 +1,17 @@
+indicateur;valeur
+taches_de_17_jours_ou_plus;11
+duree_apres_hausse_20pc;224.4
+taches_critiques_apres;20
+duree_pert_esperee;205.37
+chemin1_E;205.37
+chemin1_variance;19.14
+chemin1_ecart_type;4.37
+chemin1_P(<=202);0.221
+chemin1_P(<=210);0.855
+chemin1_date_95pc;212.6
+chemin2_E;205.37
+chemin2_variance;20.08
+chemin2_ecart_type;4.48
+chemin2_P(<=202);0.226
+chemin2_P(<=210);0.849
+chemin2_date_95pc;212.7
